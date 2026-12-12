@@ -4,13 +4,13 @@
 
 **Understand → Model → Improve**
 
-MAM 在 SketchUp 中支持数学探究：学生理解问题、建立模型、评价结果，再作改进。本指南面向教师与中小学生，介绍正在开发的 V1.4.0 工作流程。
+MAM 在 SketchUp 中支持数学探究：学生理解问题、建立模型、评价结果，再作改进。本指南面向教师与中小学生，介绍 V1.4.0 工作流程。
 
-**当前状态（2026 年 12 月 12 日）：本仓库尚未发布获批安装包。SketchUp 安装与原生功能实机验证尚未完成，SketchUp／操作系统兼容性矩阵也未验证。** 以下内容用于未来获批版本的使用准备，不代表当前已有下载或已经完成课堂使用验收。
+**当前状态（2026 年 12 月 12 日）：** V1.4.0 已在 [Release 页面](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0) 提供下载。维护者报告已在本地 MacBook 完成 SketchUp 实机验证，并确认签名有效。尚未提供确切的 SketchUp 与 macOS 版本；该报告限于此次本地环境，不代表所有 Mac 或 Windows 系统均已确认兼容。请保留备份，课堂使用前先用空白模型或工作副本测试。
 
-## 获批版本发布后的安装
+## 下载与安装
 
-1. 在 [Releases](https://github.com/Harryyu24/MAM-Platform/releases) 阅读版本说明及经验证的兼容信息，只下载该版本附带的获批 RBZ。
+1. 在 [V1.4.0 Release 页面](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0) 阅读版本说明、验证状态及已知限制，下载该版本附带的 RBZ。
 2. 保存 SketchUp 工作，备份已有安装包及测试模型。
 3. 在 SketchUp 中选择 **Extensions → Extension Manager → Install Extension**，选中下载的 `.rbz` 并按提示安装。菜单操作依据 [SketchUp 官方安装说明](https://help.sketchup.com/en/extension-warehouse/installing-trial-extension)。
 4. 通过 **Extensions → MAM Platform** 或工具栏按钮打开平台。正式上课前，先在空白测试模型中检查安装版本和基本操作。

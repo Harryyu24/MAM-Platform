@@ -4,7 +4,7 @@
 
 **Understand → Model → Improve**
 
-[简体中文](README.zh-CN.md) · [User guide](docs/USER_GUIDE.md) · [Release notes](CHANGELOG.md) · [Releases](https://github.com/Harryyu24/MAM-Platform/releases) · [Feedback](https://github.com/Harryyu24/MAM-Platform/issues)
+[简体中文](README.zh-CN.md) · [Download V1.4.0](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0) · [User guide](docs/USER_GUIDE.md) · [Release notes](CHANGELOG.md) · [Feedback](https://github.com/Harryyu24/MAM-Platform/issues)
 
 MAM Platform brings mathematical exploration into SketchUp. Designed for primary and secondary education, it helps students connect formulas, parameters and geometric transformations with three-dimensional models.
 
@@ -12,9 +12,9 @@ Students make mathematical decisions, examine results and improve their designs.
 
 ## Availability
 
-**V1.4.0 is undergoing validation. No public installer has been released yet.**
+**V1.4.0 is available.** Download [MAM_Platform_V1.4.0.rbz](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.4.0/MAM_Platform_V1.4.0.rbz) and its [SHA-256 checksum](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.4.0/SHA256SUMS.txt).
 
-This repository hosts public documentation and will distribute approved installers through [GitHub Releases](https://github.com/Harryyu24/MAM-Platform/releases). SketchUp installation, native operations and compatibility testing are still pending. Supported SketchUp and operating-system versions will be listed with each release; no compatibility range is claimed yet.
+This repository hosts public documentation and approved installers through [GitHub Releases](https://github.com/Harryyu24/MAM-Platform/releases). On 12 December 2026, the maintainer confirmed hands-on SketchUp validation on a local MacBook and a valid extension signature. Exact SketchUp/macOS versions were not supplied, and broader Mac or Windows compatibility has not been established. See the release notes for the verification scope.
 
 ## Seven connected tools
 
@@ -48,10 +48,10 @@ AI outputs can vary and may violate proportions, symmetry or topology. Evaluate 
 
 ## Installation and first use
 
-Once an approved release is available, download its `.rbz` installer and follow the [installation and user guide](docs/USER_GUIDE.md). Back up existing models before installing an update. MAM runs as a SketchUp desktop extension; this repository is not a standalone modeling application.
+Download the `.rbz` installer from the [V1.4.0 release](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0) and follow the [installation and user guide](docs/USER_GUIDE.md). Back up existing models before installing an update. MAM runs as a SketchUp desktop extension.
 
 ## Feedback
 
 Use the [bug report or teaching idea forms](https://github.com/Harryyu24/MAM-Platform/issues/new/choose). Include the MAM version, SketchUp version, operating system, reproduction steps and expected result. English and Chinese reports are welcome. Remove student information, credentials and confidential teaching materials before posting.
 
-Binary distribution terms and any confirmed compatibility information will accompany an approved release. SketchUp, Meshy and Veras are third-party products; their respective terms apply.
+For questions about using or redistributing MAM, contact the maintainer through [Issues](https://github.com/Harryyu24/MAM-Platform/issues). SketchUp, Meshy and Veras are third-party products; their respective terms apply.

@@ -4,13 +4,13 @@
 
 **Understand → Model → Improve**
 
-MAM supports mathematical inquiry in SketchUp: students explain a problem, build a model, compare it with their intentions, and improve it. This guide describes the V1.4.0 workflow under development for teachers and students.
+MAM supports mathematical inquiry in SketchUp: students explain a problem, build a model, compare it with their intentions, and improve it. This guide describes the V1.4.0 workflow for teachers and students.
 
-**Current status — 12 December 2026:** no approved installer is published in this repository. SketchUp installation and native operation tests remain incomplete, and a supported SketchUp/operating-system compatibility matrix has not been verified. The instructions below prepare for a future approved release; they do not announce an available download or classroom-ready acceptance.
+**Current status — 12 December 2026:** V1.4.0 is available from the [release page](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0). The maintainer reports completing local SketchUp testing on a MacBook and confirming that the signature is valid. The exact SketchUp and macOS versions have not been provided; this report applies to that local setup and does not establish compatibility across all Macs or Windows systems. Keep backups and try a new model or a copy of your work before classroom use.
 
-## Installation when an approved release becomes available
+## Download and installation
 
-1. Read the release notes and verified compatibility information on [Releases](https://github.com/Harryyu24/MAM-Platform/releases). Download only the approved RBZ attached to that release.
+1. Read the release notes, validation status and known limitations for [V1.4.0](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0). Download the RBZ attached to that release.
 2. Save your SketchUp work and keep a backup of any existing installation package and test model.
 3. In SketchUp, choose **Extensions → Extension Manager → Install Extension**, select the downloaded `.rbz`, and follow the prompts. This menu sequence follows [SketchUp's official installation instructions](https://help.sketchup.com/en/extension-warehouse/installing-trial-extension).
 4. Open **Extensions → MAM Platform** or its toolbar button. Begin with a new test model and confirm the installed version before a lesson.

@@ -4,7 +4,7 @@
 
 **Understand → Model → Improve｜理解 → 建模 → 改进**
 
-[English](README.md) · [使用指南](docs/USER_GUIDE.zh-CN.md) · [版本说明](CHANGELOG.zh-CN.md) · [版本下载](https://github.com/Harryyu24/MAM-Platform/releases) · [问题反馈](https://github.com/Harryyu24/MAM-Platform/issues)
+[English](README.md) · [下载 V1.4.0](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0) · [使用指南](docs/USER_GUIDE.zh-CN.md) · [版本说明](CHANGELOG.zh-CN.md) · [问题反馈](https://github.com/Harryyu24/MAM-Platform/issues)
 
 MAM Platform 依托 SketchUp，为中小学生提供数学探究与三维建模环境，帮助学生把公式、参数关系和几何变换与空间模型联系起来。
 
@@ -12,9 +12,9 @@ MAM Platform 依托 SketchUp，为中小学生提供数学探究与三维建模�
 
 ## 当前状态
 
-**V1.4.0 正在验证中，目前尚未公开发布安装包。**
+**V1.4.0 已发布。** 下载 [MAM_Platform_V1.4.0.rbz](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.4.0/MAM_Platform_V1.4.0.rbz) 和 [SHA-256 校验文件](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.4.0/SHA256SUMS.txt)。
 
-本仓库用于公开介绍、使用文档、版本说明和用户反馈。经确认的正式安装包将通过 [GitHub Releases](https://github.com/Harryyu24/MAM-Platform/releases) 提供。SketchUp 安装、原生操作和兼容性实机验证尚未完成；支持的 SketchUp 与操作系统版本将在发布时说明，目前不承诺兼容范围。
+本仓库提供公开介绍、使用文档、版本说明、用户反馈和 [GitHub Releases](https://github.com/Harryyu24/MAM-Platform/releases) 正式安装包。2026 年 12 月 12 日，负责人确认已在本地 MacBook 完成 SketchUp 实机验证，签名有效。尚未提供具体 SketchUp/macOS 版本，也未建立更广泛的 Mac 或 Windows 兼容结论；验证范围详见版本说明。
 
 ## 七个功能模块
 
@@ -48,10 +48,10 @@ AI 输出具有随机性，可能偏离比例、对称性或拓扑约束。应�
 
 ## 安装与开始使用
 
-正式版本发布后，请下载经过确认的 `.rbz`，按照[安装与使用指南](docs/USER_GUIDE.zh-CN.md)操作；更新前备份已有模型。MAM 作为 SketchUp 桌面扩展运行。
+请从 [V1.4.0 Release](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0) 下载 `.rbz`，按照[安装与使用指南](docs/USER_GUIDE.zh-CN.md)操作；更新前备份已有模型。MAM 作为 SketchUp 桌面扩展运行。
 
 ## 反馈与建议
 
 请使用[问题反馈或教学建议表单](https://github.com/Harryyu24/MAM-Platform/issues/new/choose)，提供 MAM 版本、SketchUp 版本、操作系统、复现步骤和预期结果，支持中英文。公开提交前删除学生个人信息、身份凭证及内部教学材料。
 
-安装包使用条款和已确认的兼容信息将在正式发布时提供。SketchUp、Meshy、Veras 为第三方产品，其服务遵循各自条款。
+如有 MAM 使用或再分发方面的问题，请通过 [Issues](https://github.com/Harryyu24/MAM-Platform/issues) 联系维护者。SketchUp、Meshy、Veras 为第三方产品，其服务遵循各自条款。

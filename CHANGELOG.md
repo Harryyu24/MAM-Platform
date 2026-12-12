@@ -2,9 +2,9 @@
 
 [简体中文](CHANGELOG.zh-CN.md) · [Project overview](README.md)
 
-## 1.4.0 — Unreleased
+## 1.4.0 — 2026-12-12
 
-No public installer is available yet. The following describes the current implementation under validation; it is not a claim of completed SketchUp testing.
+[Download V1.4.0](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0). The maintainer authorized this release and reports completed SketchUp hands-on validation on a local MacBook, with a valid signature.
 
 ### Added and improved
 
@@ -20,12 +20,18 @@ No public installer is available yet. The following describes the current implem
 ### Validation and limitations
 
 - Source-level syntax, mathematical mesh, input-validation, prompt-state and packaging checks have passed in the development environment.
-- SketchUp installation, signature validation, native operations, undo/redo, persistence and supported system/version combinations still require hands-on testing.
+- The maintainer confirmed hands-on SketchUp validation and signature validity on a local MacBook on 12 December 2026. Exact SketchUp/macOS versions and a detailed case-by-case test record were not supplied. This does not establish compatibility across other systems or versions.
 - Motion and Boolean results are computed by SketchUp after execution; representative previews are not arbitrary-input geometric solvers.
 - Canvas previews use approximate depth sorting without exact hidden-line classification. Curved geometry is discretized.
 - AI prompt history is session-only. External AI outputs may not satisfy geometric constraints.
 
+### Installer integrity
+
+- Download: `MAM_Platform_V1.4.0.rbz`, 489610 bytes; 13 encrypted internal Ruby files and a signature file. Frontend resources remain readable.
+- SHA-256: `db828a4a0b60464f69cfc7bff990316e54221a88d4cdd33b73269910a2154101`.
+- The maintainer-supplied signed archive is unchanged; only the download filename has been standardized. The bundled historical README still contains DEV/unsigned wording from before signing. These release notes record the current publication and maintainer-confirmed signature status.
+
 ## Public repository — 2026-12-12
 
 - Established English and Chinese project overviews, user guides, release notes and feedback forms.
-- No installer or public software Release published in this documentation update.
+- The initial documentation setup preceded the V1.4.0 software release listed above.
