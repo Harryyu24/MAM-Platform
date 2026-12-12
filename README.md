@@ -1,0 +1,57 @@
+# MAM Platform
+
+**Mathematical Application & Modeling**
+
+**Understand → Model → Improve**
+
+[简体中文](README.zh-CN.md) · [User guide](docs/USER_GUIDE.md) · [Release notes](CHANGELOG.md) · [Releases](https://github.com/Harryyu24/MAM-Platform/releases) · [Feedback](https://github.com/Harryyu24/MAM-Platform/issues)
+
+MAM Platform brings mathematical exploration into SketchUp. Designed for primary and secondary education, it helps students connect formulas, parameters and geometric transformations with three-dimensional models.
+
+Students make mathematical decisions, examine results and improve their designs. Deterministic tools support calculation and modeling; generative AI offers further design exploration.
+
+## Availability
+
+**V1.4.0 is undergoing validation. No public installer has been released yet.**
+
+This repository hosts public documentation and will distribute approved installers through [GitHub Releases](https://github.com/Harryyu24/MAM-Platform/releases). SketchUp installation, native operations and compatibility testing are still pending. Supported SketchUp and operating-system versions will be listed with each release; no compatibility range is claimed yet.
+
+## Seven connected tools
+
+| Module | Tool | Explore |
+| --- | --- | --- |
+| 01 | Motion Generation | Extrusion, revolution, sweep and loft |
+| 02 | Geometric Transformation | Translation, rotation, reflection, scaling, shear and arrays |
+| 03 | Boolean Operations | Union, intersection and difference of solids |
+| 04 | Parametric Modeling | Six model families with formulas, adjustable parameters and previews |
+| 05 | Projection & Views | Front, top, left and isometric orthographic views |
+| 06 | AI Generate Object | Structured prompts and guided exploration with Meshy |
+| 07 | AI Render | Structured prompts and visual exploration with Veras |
+
+The shared geometry workspace provides **A–F storage slots** for independent copies of geometry. Parametric models include a wave surface, regular prism, conical frustum, surface of revolution, twisted prism and radial ripple surface.
+
+## From a question to a better model
+
+1. **Understand:** identify the quantities, relationships and constraints in a problem.
+2. **Model:** choose a geometric construction, adjust parameters and inspect its structure.
+3. **Improve:** compare the result with the intended constraints, explain differences and revise.
+
+For example, vary the number of sides of a regular prism while holding its side length and height fixed. Predict how the footprint and volume will change, then use the model to examine your reasoning. See the [user guide](docs/USER_GUIDE.md) for further tasks.
+
+## Mathematical tools and AI
+
+Modules **01–05** use deterministic mathematical and geometric operations. Curved models are discretized, so segmentation affects their approximation. Lightweight previews communicate structure; they do not provide engineering rendering or exact hidden-line classification. Motion and Boolean examples are labeled illustrations; actual results depend on SketchUp operations.
+
+Modules **06–07** compose editable English prompts locally and provide links to external AI services. MAM does not call third-party AI APIs or automatically upload models, images or prompts. Using an external service is a separate, user-initiated step and may require an account or payment.
+
+AI outputs can vary and may violate proportions, symmetry or topology. Evaluate the constraints explicitly; differences between two generations cannot all be attributed to one changed prompt parameter. Prompt comparisons are retained within the current dialog session.
+
+## Installation and first use
+
+Once an approved release is available, download its `.rbz` installer and follow the [installation and user guide](docs/USER_GUIDE.md). Back up existing models before installing an update. MAM runs as a SketchUp desktop extension; this repository is not a standalone modeling application.
+
+## Feedback
+
+Use the [bug report or teaching idea forms](https://github.com/Harryyu24/MAM-Platform/issues/new/choose). Include the MAM version, SketchUp version, operating system, reproduction steps and expected result. English and Chinese reports are welcome. Remove student information, credentials and confidential teaching materials before posting.
+
+Binary distribution terms and any confirmed compatibility information will accompany an approved release. SketchUp, Meshy and Veras are third-party products; their respective terms apply.

@@ -1,0 +1,34 @@
+name: Teaching idea or feature request / 教学建议与功能需求
+description: Describe the mathematical goal and how students would use the tool. / 从数学目标和学生使用方式提出建议。
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English and Chinese are welcome. Please do not include identifiable student work or internal teaching materials.
+        支持中英文，请勿包含可识别的学生作品或内部教学资料。
+  - type: textarea
+    id: goal
+    attributes:
+      label: Mathematical or teaching goal / 数学或教学目标
+      description: What should students understand, model or improve? / 希望学生理解、建立或改进什么？
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Classroom task and current difficulty / 课堂任务与当前困难
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior / 建议的功能表现
+      description: A small, concrete example is helpful. / 请尽可能提供简洁具体的例子。
+    validations:
+      required: true
+  - type: textarea
+    id: success
+    attributes:
+      label: How would we judge success? / 如何判断改进有效？
+      description: Describe mathematical constraints or observable learning outcomes. / 请说明数学约束或可观察的学习表现。

@@ -1,0 +1,64 @@
+name: Bug report / 问题反馈
+description: Report a reproducible problem without personal or confidential data. / 请提供可复现问题并删除隐私信息。
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English and Chinese are welcome. Public reports are visible to everyone.
+        支持中英文，反馈内容公开可见。请勿上传 Token、学生个人资料、内部教学材料或未公开开发包。
+  - type: input
+    id: mam-version
+    attributes:
+      label: MAM version / 平台版本
+      placeholder: Version shown in the MAM window / 平台窗口显示的版本
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: SketchUp version and operating system / SketchUp 版本与操作系统
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: Affected area / 涉及功能
+      options:
+        - Installation or loading / 安装与加载
+        - Shared workspace and A–F / 公共工作区与暂存
+        - 01 Motion Generation
+        - 02 Geometric Transformation
+        - 03 Boolean Operations
+        - 04 Parametric Modeling
+        - 05 Projection & Views
+        - 06 AI Generate Object
+        - 07 AI Render
+        - Documentation or other / 文档或其他
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps and parameters / 复现步骤与参数
+      description: Include the input shape and smallest example that reproduces the issue. / 请说明输入图形与最小复现案例。
+    validations:
+      required: true
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: Expected and actual result / 预期与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized screenshots or errors (optional) / 脱敏截图或错误信息（可选）
+      description: Inspect screenshots and Ruby Console text before posting. / 发布前检查截图和 Ruby Console 文本，不要公开开发包或源码。
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public sharing / 公开提交
+      options:
+        - label: I removed credentials, student information and confidential material. / 我已删除身份凭证、学生信息与内部资料。
+          required: true
