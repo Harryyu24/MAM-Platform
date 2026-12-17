@@ -50,6 +50,12 @@ AI 输出具有随机性，可能偏离比例、对称性或拓扑约束。应�
 
 请从 [V1.4.0 Release](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0) 下载 `.rbz`，按照[安装与使用指南](docs/USER_GUIDE.zh-CN.md)操作；更新前备份已有模型。MAM 作为 SketchUp 桌面扩展运行。
 
+## 轻量课堂 HTML 工具
+
+[**MAM Projection Lab V1.0**](classroom-tools/projection-lab/README.md) 用于教师课堂演示**三视图投影**，采用**中英双语界面**。单个受保护 HTML 文件约 **207 KiB**，便于保存并在教学电脑使用，可独立于 SketchUp 扩展打开。
+
+[下载 HTML](https://github.com/Harryyu24/MAM-Platform/raw/refs/heads/main/classroom-tools/projection-lab/MAM_Projection_Lab_V1.0_Protected.html)。课前请向资源提供者获取展示密码，使用方法见[英文快速指南](classroom-tools/projection-lab/README.md)。
+
 ## 反馈与建议
 
 请使用[问题反馈或教学建议表单](https://github.com/Harryyu24/MAM-Platform/issues/new/choose)，提供 MAM 版本、SketchUp 版本、操作系统、复现步骤和预期结果，支持中英文。公开提交前删除学生个人信息、身份凭证及内部教学材料。

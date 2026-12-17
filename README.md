@@ -50,6 +50,12 @@ AI outputs can vary and may violate proportions, symmetry or topology. Evaluate 
 
 Download the `.rbz` installer from the [V1.4.0 release](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0) and follow the [installation and user guide](docs/USER_GUIDE.md). Back up existing models before installing an update. MAM runs as a SketchUp desktop extension.
 
+## Lightweight classroom HTML tool
+
+[**MAM Projection Lab V1.0**](classroom-tools/projection-lab/README.md) is a lightweight HTML resource for teacher-led demonstrations of **three-view orthographic projection**, with a **bilingual Chinese/English interface**. Its single protected file is about **207 KiB**, making it convenient to save and use on teaching computers independently of the SketchUp extension.
+
+[Download HTML](https://github.com/Harryyu24/MAM-Platform/raw/refs/heads/main/classroom-tools/projection-lab/MAM_Projection_Lab_V1.0_Protected.html). Obtain the display password from the resource provider before class; see the [quick-start guide](classroom-tools/projection-lab/README.md).
+
 ## Feedback
 
 Use the [bug report or teaching idea forms](https://github.com/Harryyu24/MAM-Platform/issues/new/choose). Include the MAM version, SketchUp version, operating system, reproduction steps and expected result. English and Chinese reports are welcome. Remove student information, credentials and confidential teaching materials before posting.
