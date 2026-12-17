@@ -4,6 +4,12 @@
 
 [Download the protected HTML](https://github.com/Harryyu24/MAM-Platform/raw/refs/heads/main/classroom-tools/projection-lab/MAM_Projection_Lab_V1.0_Protected.html) · [View the file](MAM_Projection_Lab_V1.0_Protected.html) · [MAM Platform](../../README.md)
 
+## Unlocked interface preview
+
+![Unlocked MAM Projection Lab classroom interface showing front, left and top orthographic views alongside the parallel 3D view](screenshots/projection-lab-unlocked.png)
+
+Screenshot provided by the project owner: a stepped solid displayed in the front, left and top views alongside its parallel 3D view, with Chinese/English view labels. The display password is not shown.
+
 ## Designed for everyday teaching
 
 - **Teacher-led demonstrations:** support explanations and discussion of three-view orthographic projection during a lesson.
