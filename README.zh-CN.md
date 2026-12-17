@@ -52,7 +52,7 @@ AI 输出具有随机性，可能偏离比例、对称性或拓扑约束。应�
 
 ## 轻量课堂 HTML 工具
 
-[**MAM Projection Lab V1.0**](classroom-tools/projection-lab/README.md) 用于教师课堂演示**三视图投影**，采用**中英双语界面**。单个受保护 HTML 文件约 **207 KiB**，便于保存并在教学电脑使用，可独立于 SketchUp 扩展打开。
+[**MAM Projection Lab V1.0**](classroom-tools/projection-lab/README.md) 用于教师课堂演示**三视图投影**，**关键任务和视图标签中英双语对照**，操作和详细提示以中文为主。单个受保护 HTML 文件约 **207 KiB**，便于保存并在教学电脑使用，可独立于 SketchUp 扩展打开。
 
 [下载 HTML](https://github.com/Harryyu24/MAM-Platform/raw/refs/heads/main/classroom-tools/projection-lab/MAM_Projection_Lab_V1.0_Protected.html)。课前请向资源提供者获取展示密码，使用方法见[英文快速指南](classroom-tools/projection-lab/README.md)。
 

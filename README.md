@@ -52,7 +52,7 @@ Download the `.rbz` installer from the [V1.4.0 release](https://github.com/Harry
 
 ## Lightweight classroom HTML tool
 
-[**MAM Projection Lab V1.0**](classroom-tools/projection-lab/README.md) is a lightweight HTML resource for teacher-led demonstrations of **three-view orthographic projection**, with a **bilingual Chinese/English interface**. Its single protected file is about **207 KiB**, making it convenient to save and use on teaching computers independently of the SketchUp extension.
+[**MAM Projection Lab V1.0**](classroom-tools/projection-lab/README.md) is a lightweight HTML resource for teacher-led demonstrations of **three-view orthographic projection**, with **bilingual Chinese/English labels for key tasks and views**. Controls and detailed guidance are primarily in Chinese. Its single protected file is about **207 KiB**, making it convenient to save and use on teaching computers independently of the SketchUp extension.
 
 [Download HTML](https://github.com/Harryyu24/MAM-Platform/raw/refs/heads/main/classroom-tools/projection-lab/MAM_Projection_Lab_V1.0_Protected.html). Obtain the display password from the resource provider before class; see the [quick-start guide](classroom-tools/projection-lab/README.md).
 

@@ -1,6 +1,6 @@
 # MAM Projection Lab V1.0
 
-**A lightweight classroom demonstration tool for three-view orthographic projection, with a bilingual Chinese/English interface.**
+**A lightweight classroom demonstration tool for three-view orthographic projection, with a Chinese interface and bilingual Chinese/English labels for key tasks and views.**
 
 [Download the protected HTML](https://github.com/Harryyu24/MAM-Platform/raw/refs/heads/main/classroom-tools/projection-lab/MAM_Projection_Lab_V1.0_Protected.html) · [View the file](MAM_Projection_Lab_V1.0_Protected.html) · [MAM Platform](../../README.md)
 
@@ -8,8 +8,16 @@
 
 - **Teacher-led demonstrations:** support explanations and discussion of three-view orthographic projection during a lesson.
 - **Lightweight delivery:** one protected HTML file, about **207 KiB** (211667 bytes), easy to save and carry between teaching computers.
-- **Bilingual interface:** **Chinese and English** support classroom use and sharing across teaching contexts.
+- **Bilingual key labels:** task headings and front/left/top view labels include **Chinese and English**. Detailed controls and guidance are primarily in Chinese; there is no full English-language switch.
 - **Browser-based use:** download the HTML and open it in a browser. The classroom resource can be used independently of the MAM SketchUp extension.
+- **Self-contained lesson:** the HTML includes its scripts, styles and logo, with no external script or stylesheet dependencies.
+
+## Classroom demonstrations
+
+- **Extrusion & Push/Pull:** vary a planar shape or a solid's dimensions and push/pull settings, then compare the four views.
+- **Cube Stacking:** enter a grid of column heights and explore the resulting solid and its projections.
+- **Predict, then check:** hide the three projections while students predict them, then reveal the views to compare.
+- Rotate the object to update the projections from fixed viewing directions. Optional hidden-edge dashes and cube divisions support discussion.
 
 ## Download and present
 
@@ -19,7 +27,7 @@
 4. Choose **教学展示**, enter the **Display password / 展示密码**, and click **解锁并展示**.
 5. Use **全屏** for presentation and **锁定** to return to the access screen.
 
-Try the file and password on the classroom computer before teaching. The classroom purpose and bilingual interface are described by the resource provider. The supplied HTML is password-protected; the inner lesson content has not been unlocked as part of this repository addition.
+Try the file and password on the classroom computer before teaching. The supplied HTML remains password-protected; no password or decrypted copy is distributed in this repository.
 
 ## File integrity
 
