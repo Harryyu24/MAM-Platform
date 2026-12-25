@@ -2,6 +2,20 @@
 
 [简体中文](CHANGELOG.zh-CN.md) · [Project overview](README.md)
 
+## 1.8.1 — 2026-12-25
+
+[Download V1.8.1](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.8.1). **Time-limited release, valid through 30 June 2027 (inclusive).** The extension uses the computer’s local date. A reminder appears on 24 June. Modules 01–08 stop working on 1 July 2027. Existing models are preserved.
+
+- Clearer edges and transparent faces in 01–03. Explore horizontal sections, wave height maps and radial profiles in 04. Both wave models use a consistent cycle count.
+- Module 05 adds extrusion and cube-stack projection tasks. Module 08 introduces three levels of Spatial Training 1 with a 60-second timer per question. H gives immediate results and supports extra challenges after the grade target is met.
+- The 13 internal Ruby files are encrypted. Frontend assets remain readable. The maintainer confirmed hands-on testing in SketchUp, a valid signature and permission to distribute the included assets. Exact OS and SketchUp versions were not supplied. Test on a copy before classroom use. The installer retains the earlier DEV and unsigned-build wording.
+
+[MAM_Platform_V1.8.1.rbz](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.8.1/MAM_Platform_V1.8.1.rbz) · 554330 bytes · [SHA256SUMS.txt](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.8.1/SHA256SUMS.txt)
+
+```text
+170befac6ce6b12b9aeff22406b2b708db60f1a84e5cdd26df3dff8be1ac889e
+```
+
 ## 1.4.0 — 2026-12-12
 
 [Download V1.4.0](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0). The maintainer authorized this release and reports completed SketchUp hands-on validation on a local MacBook, with a valid signature.

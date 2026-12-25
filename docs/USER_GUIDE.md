@@ -4,13 +4,15 @@
 
 **Understand → Model → Improve**
 
-MAM supports mathematical inquiry in SketchUp: students explain a problem, build a model, compare it with their intentions, and improve it. This guide describes the V1.4.0 workflow for teachers and students.
+MAM supports mathematical inquiry in SketchUp: students explain a problem, build a model, compare it with their intentions, and improve it. This guide describes the V1.8.1 workflow for teachers and students.
 
-**Current status — 12 December 2026:** V1.4.0 is available from the [release page](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0). The maintainer reports completing local SketchUp testing on a MacBook and confirming that the signature is valid. The exact SketchUp and macOS versions have not been provided; this report applies to that local setup and does not establish compatibility across all Macs or Windows systems. Keep backups and try a new model or a copy of your work before classroom use.
+**Time-limited release, valid through 30 June 2027 (inclusive).** The extension uses the computer’s local date. A reminder appears on 24 June. Modules 01–08 stop working on 1 July 2027. Existing models are preserved.
+
+The maintainer confirmed hands-on testing in SketchUp, a valid signature and permission to distribute the included assets. Exact OS and SketchUp versions were not supplied. Test on a copy before classroom use. The installer retains the earlier DEV and unsigned-build wording.
 
 ## Download and installation
 
-1. Read the release notes, validation status and known limitations for [V1.4.0](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0). Download the RBZ attached to that release.
+1. Read the release notes, validation status and known limitations for [V1.8.1](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.8.1). Download the RBZ attached to that release.
 2. Save your SketchUp work and keep a backup of any existing installation package and test model.
 3. In SketchUp, choose **Extensions → Extension Manager → Install Extension**, select the downloaded `.rbz`, and follow the prompts. This menu sequence follows [SketchUp's official installation instructions](https://help.sketchup.com/en/extension-warehouse/installing-trial-extension).
 4. Open **Extensions → MAM Platform** or its toolbar button. Begin with a new test model and confirm the installed version before a lesson.
@@ -41,6 +43,7 @@ Keep the original geometry while comparing alternatives. Slot data belongs to th
 | **05 Projection & Views** | Select one three-dimensional group/component, or complete connected geometry, then choose a view. | Front is viewed from −Y, top from +Z, left from −X, and isometric from +X/−Y/+Z. Switching views changes the camera. |
 | **06 AI Generate Object** | Compose and copy an English prompt, then open Meshy for an external generation task. | Proportions, symmetry, connectivity and the resulting geometry. |
 | **07 AI Render** | Compose and copy an English prompt, then use a model image or sketch with Veras externally. | Whether the visual result preserves the intended massing, openings and proportions. |
+| **08 Spatial Training 1** | Observe and reconstruct a target. | Compare its dimensions with section and profile evidence. |
 
 ### Read previews carefully
 
@@ -56,18 +59,28 @@ Lengths are entered in **millimetres**; angle controls use **degrees**. Model ty
 
 | Model | Main parameters and mathematical meaning |
 | --- | --- |
-| **Wave Surface** | Width W, depth D, amplitude A, frequency f and resolution; `z = A sin(πfx/W) cos(πy/D)`. Setting A=0 gives a plane. |
+| **Wave Surface** | Width W, depth D, amplitude A, cycle count f and resolution; $z=A\sin\left(\frac{2\pi fx}{W}\right)\cos\left(\frac{\pi y}{D}\right)$. Setting A=0 gives a plane. |
 | **Regular Prism** | Number of sides n, side length s and height h; `V = ns²h / (4 tan(π/n))`. The side-length control is not a radius. |
 | **Conical Frustum** | Bottom/top **radii**, height and circular segments. Equal radii give a cylinder-like polygonal approximation. |
 | **Surface of Revolution** | End radius R, bulge B, height and segments; `r(t) = R + B sin(πt)`, with t from 0 to 1. |
 | **Twisted Prism** | Side count, side length, height, total twist angle and height levels. The top section rotates relative to the bottom. |
-| **Radial Ripple** | Radius R, amplitude A, frequency f and subdivisions; `z = A cos(2πfρ/R)`, where ρ is distance from the center. |
+| **Radial Ripple** | Radius R, amplitude A, cycle count f and subdivisions; $z=A\cos\left(\frac{2\pi f\rho}{R}\right)$, where ρ is distance from the center. |
 
 Wave and ripple models have **zero thickness**. The other four are designed as closed, faceted solids. Circular and curved shapes are discretized approximations; increasing subdivisions changes the approximation and workload, not the underlying formula.
 
 For a first model, adjust parameters in the preview and click **创建新模型**. To revise one, select the MAM parametric group, click **读取所选模型**, adjust parameters, then click **更新当前模型**.
 
 **实时更新模型 / Live update** is optional: once enabled and a target is created or read, parameter changes can automatically modify that target. Leave it off while predicting or comparing changes. Updating rebuilds the group's internal geometry while retaining its outer transformation; do not add unrelated objects inside that group before updating. Changing model type unbinds the previous target. Use copies for alternatives, and save your work.
+
+### Reading sections and cycle counts
+
+For prisms, frustums, surfaces of revolution and twisted prisms, the section moves from the base at t = 0 to the top at t = 1. For a frustum, $z=ht$ and $r=R_0+(R_1-R_0)t$. Wave surfaces use height maps. Radial ripples use a profile from center to edge. Preview guides are not saved as model geometry.
+
+The cycle count is $f=\frac{L}{\lambda}$. Measure both lengths in the horizontal plane. The wave path spans the width along the centerline. The ripple path spans one radius. Earlier wave parameters are converted on load to preserve the shape.
+
+## 05 Projection & Views
+
+Explore extrusions and stacked cubes in the built-in classroom or switch between orthographic views of a selection in SketchUp.
 
 ## Use AI as a design partner
 
@@ -76,6 +89,16 @@ In 06 or 07, choose design dimensions and constraints, click **生成 / 更新�
 Click **保留本轮为对照** before changing a dimension. The comparison shows changed menu parameters and preserves the previous prompt; inspect manual text edits as well. This history belongs to the current MAM window and is lost when it closes. Keep your own task record if needed, without student personal information.
 
 AI output is stochastic. A request for symmetry, exact proportions or a certain number of parts is not a guarantee. Repeat generations, examine constraint failures, and distinguish image appearance from measurable three-dimensional geometry. Do not attribute every difference between two outputs to the one parameter you changed. Task illustrations are not generated outcomes or student work.
+
+## 08 Spatial Training 1
+
+Complete S, S+ and H in order, with up to three rounds per level. Observe the target before starting. The controls are locked until the timer starts. Returning from practice in 04 brings up a new case. Once started, each question allows 60 seconds. You can submit early. Switching modules and closing the panel are locked until submission. Timeouts submit automatically.
+
+- **S** Reconstruct a regular prism, a frustum and a surface of revolution from written dimensions. Results appear after all three submissions. All three must be correct. Record grade, class and name after passing. Use a classroom alias on shared computers.
+- **S+** Read the dimensions from the drawing. Rotate or zoom each preview independently. Complete the set correctly to pass. Only missed questions carry into a retry.
+- **H** Compare the target with a height map, a horizontal cross section or a radial profile of your model. Each submission is marked immediately. The trophy requires one correct answer in grades 5–6, two in grade 7 or three in grades 8–9. Finish any remaining questions to earn one rocket per extra correct answer.
+
+Restarting SketchUp clears temporary progress. Only the best achievement and registration details persist locally. A computer reset may erase them. Remove student details from public reports.
 
 ## Three inquiry tasks
 

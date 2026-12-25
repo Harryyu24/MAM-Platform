@@ -4,7 +4,7 @@
 
 **Understand → Model → Improve**
 
-[简体中文](README.zh-CN.md) · [Download V1.4.0](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0) · [User guide](docs/USER_GUIDE.md) · [Release notes](CHANGELOG.md) · [Feedback](https://github.com/Harryyu24/MAM-Platform/issues)
+[简体中文](README.zh-CN.md) · [Download V1.8.1](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.8.1) · [User guide](docs/USER_GUIDE.md) · [Release notes](CHANGELOG.md) · [Feedback](https://github.com/Harryyu24/MAM-Platform/issues)
 
 MAM Platform brings mathematical exploration into SketchUp. Designed for primary and secondary education, it helps students connect formulas, parameters and geometric transformations with three-dimensional models.
 
@@ -12,21 +12,24 @@ Students make mathematical decisions, examine results and improve their designs.
 
 ## Availability
 
-**V1.4.0 is available.** Download [MAM_Platform_V1.4.0.rbz](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.4.0/MAM_Platform_V1.4.0.rbz) and its [SHA-256 checksum](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.4.0/SHA256SUMS.txt).
+**V1.8.1 is available.** Download [MAM_Platform_V1.8.1.rbz](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.8.1/MAM_Platform_V1.8.1.rbz) and its [SHA-256 checksum](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.8.1/SHA256SUMS.txt).
 
-This repository hosts public documentation and approved installers through [GitHub Releases](https://github.com/Harryyu24/MAM-Platform/releases). On 12 December 2026, the maintainer confirmed hands-on SketchUp validation on a local MacBook and a valid extension signature. Exact SketchUp/macOS versions were not supplied, and broader Mac or Windows compatibility has not been established. See the release notes for the verification scope.
+**Time-limited release, valid through 30 June 2027 (inclusive).** The extension uses the computer’s local date. A reminder appears on 24 June. Modules 01–08 stop working on 1 July 2027. Existing models are preserved.
 
-## Seven connected tools
+The maintainer confirmed hands-on testing in SketchUp, a valid signature and permission to distribute the included assets. Exact OS and SketchUp versions were not supplied. Test on a copy before classroom use. The installer retains the earlier DEV and unsigned-build wording.
+
+## Eight connected tools
 
 | Module | Tool | Explore |
 | --- | --- | --- |
 | 01 | Motion Generation | Extrusion, revolution, sweep and loft |
 | 02 | Geometric Transformation | Translation, rotation, reflection, scaling, shear and arrays |
 | 03 | Boolean Operations | Union, intersection and difference of solids |
-| 04 | Parametric Modeling | Six model families with formulas, adjustable parameters and previews |
+| 04 | Parametric Modeling | Six model families with cross sections, height maps and radial profiles |
 | 05 | Projection & Views | Front, top, left and isometric orthographic views |
 | 06 | AI Generate Object | Structured prompts and guided exploration with Meshy |
 | 07 | AI Render | Structured prompts and visual exploration with Veras |
+| 08 | Spatial Training 1 | Observe a model, read its dimensions and reconstruct it under a time limit |
 
 The shared geometry workspace provides **A–F storage slots** for independent copies of geometry. Parametric models include a wave surface, regular prism, conical frustum, surface of revolution, twisted prism and radial ripple surface.
 
@@ -48,7 +51,7 @@ AI outputs can vary and may violate proportions, symmetry or topology. Evaluate 
 
 ## Installation and first use
 
-Download the `.rbz` installer from the [V1.4.0 release](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0) and follow the [installation and user guide](docs/USER_GUIDE.md). Back up existing models before installing an update. MAM runs as a SketchUp desktop extension.
+Download the `.rbz` installer from the [V1.8.1 release](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.8.1) and follow the [installation and user guide](docs/USER_GUIDE.md). Back up existing models before installing an update. MAM runs as a SketchUp desktop extension.
 
 ## Lightweight classroom HTML tool
 

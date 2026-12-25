@@ -34,6 +34,7 @@ body:
         - 05 Projection & Views
         - 06 AI Generate Object
         - 07 AI Render
+        - 08 Spatial Training 1
         - Documentation or other / 文档或其他
     validations:
       required: true

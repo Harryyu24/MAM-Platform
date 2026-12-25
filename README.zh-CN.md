@@ -4,7 +4,7 @@
 
 **Understand → Model → Improve｜理解 → 建模 → 改进**
 
-[English](README.md) · [下载 V1.4.0](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0) · [使用指南](docs/USER_GUIDE.zh-CN.md) · [版本说明](CHANGELOG.zh-CN.md) · [问题反馈](https://github.com/Harryyu24/MAM-Platform/issues)
+[English](README.md) · [下载 V1.8.1](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.8.1) · [使用指南](docs/USER_GUIDE.zh-CN.md) · [版本说明](CHANGELOG.zh-CN.md) · [问题反馈](https://github.com/Harryyu24/MAM-Platform/issues)
 
 MAM Platform 依托 SketchUp，为中小学生提供数学探究与三维建模环境，帮助学生把公式、参数关系和几何变换与空间模型联系起来。
 
@@ -12,21 +12,24 @@ MAM Platform 依托 SketchUp，为中小学生提供数学探究与三维建模�
 
 ## 当前状态
 
-**V1.4.0 已发布。** 下载 [MAM_Platform_V1.4.0.rbz](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.4.0/MAM_Platform_V1.4.0.rbz) 和 [SHA-256 校验文件](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.4.0/SHA256SUMS.txt)。
+**V1.8.1 已发布。** 下载 [MAM_Platform_V1.8.1.rbz](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.8.1/MAM_Platform_V1.8.1.rbz) 和 [SHA-256 校验文件](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.8.1/SHA256SUMS.txt)。
 
-本仓库提供公开介绍、使用文档、版本说明、用户反馈和 [GitHub Releases](https://github.com/Harryyu24/MAM-Platform/releases) 正式安装包。2026 年 12 月 12 日，负责人确认已在本地 MacBook 完成 SketchUp 实机验证，签名有效。尚未提供具体 SketchUp/macOS 版本，也未建立更广泛的 Mac 或 Windows 兼容结论；验证范围详见版本说明。
+**限时版有效期至 2027 年 6 月 30 日（含）。** 按电脑本地日期判断，6 月 24 日开始提醒，7 月 1 日起 01–08 模块停止使用。到期不删除已有模型。
 
-## 七个功能模块
+负责人已确认 SketchUp 实机运行、签名有效和案例素材可公开。未提供具体操作系统及 SketchUp 版本，请在课堂使用前用模型副本试运行。原件保留了签名前的 DEV 和未签名说明。
+
+## 八个功能模块
 
 | 编号 | 正式名称 | 数学探究内容 |
 | --- | --- | --- |
 | 01 | Motion Generation | 推拉、旋转、扫掠、放样 |
 | 02 | Geometric Transformation | 平移、旋转、镜像、缩放、剪切、阵列 |
 | 03 | Boolean Operations | 实体的并集、交集和差集 |
-| 04 | Parametric Modeling | 六类模型、数学公式、参数调节和动态预览 |
+| 04 | Parametric Modeling | 六类模型、水平截面、高度热力图和径向剖面 |
 | 05 | Projection & Views | 主视、俯视、左视和立体平行投影 |
 | 06 | AI Generate Object | 结构化提示词与 Meshy 三维设计探索 |
 | 07 | AI Render | 结构化提示词与 Veras 视觉探索 |
+| 08 | Spatial Training 1 | 观察案例、读图、限时调参重构与分层反馈 |
 
 公共图形工作区提供 **A—F 暂存位**，保存几何对象的独立副本。参数模型库包含波形曲面、正多边形棱柱、圆台、旋转曲面、扭转棱柱和径向波纹曲面。
 
@@ -48,7 +51,7 @@ AI 输出具有随机性，可能偏离比例、对称性或拓扑约束。应�
 
 ## 安装与开始使用
 
-请从 [V1.4.0 Release](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0) 下载 `.rbz`，按照[安装与使用指南](docs/USER_GUIDE.zh-CN.md)操作；更新前备份已有模型。MAM 作为 SketchUp 桌面扩展运行。
+请从 [V1.8.1 Release](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.8.1) 下载 `.rbz`，按照[安装与使用指南](docs/USER_GUIDE.zh-CN.md)操作；更新前备份已有模型。MAM 作为 SketchUp 桌面扩展运行。
 
 ## 轻量课堂 HTML 工具
 

@@ -2,6 +2,20 @@
 
 [English](CHANGELOG.md) · [平台介绍](README.zh-CN.md)
 
+## 1.8.1 — 2026-12-25
+
+[下载 V1.8.1](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.8.1)。**限时版有效期至 2027 年 6 月 30 日（含）。** 按电脑本地日期判断，6 月 24 日开始提醒，7 月 1 日起 01–08 模块停止使用。到期不删除已有模型。
+
+- 01–03 采用透明面与分色棱线。04 可查看动态水平截面、波形高度热力图和径向剖面。两类波形共用周期数 f。
+- 05 加入推拉与小立方体堆叠的多视图探究。08 空间训练 1 设 S、S+、H 三级，每题开始后限时 60 秒，H 逐题批改，按年级达标后还可以挑战剩余题目。
+- 13 个内部 Ruby 文件已加密，前端仍可读取。负责人已确认 SketchUp 实机运行、签名有效和案例素材可公开。未提供具体操作系统及 SketchUp 版本，请在课堂使用前用模型副本试运行。原件保留了签名前的 DEV 和未签名说明。
+
+[MAM_Platform_V1.8.1.rbz](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.8.1/MAM_Platform_V1.8.1.rbz) · 554330 bytes · [SHA256SUMS.txt](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.8.1/SHA256SUMS.txt)
+
+```text
+170befac6ce6b12b9aeff22406b2b708db60f1a84e5cdd26df3dff8be1ac889e
+```
+
 ## 1.4.0 — 2026-12-12
 
 [下载 V1.4.0](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.4.0)。负责人已授权发布，并确认在本地 MacBook 完成 SketchUp 实机验证，签名有效。
