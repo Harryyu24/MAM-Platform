@@ -4,15 +4,15 @@
 
 **Understand → Model → Improve**
 
-MAM supports mathematical inquiry in SketchUp: students explain a problem, build a model, compare it with their intentions, and improve it. This guide describes the V1.8.1 workflow for teachers and students.
+MAM supports mathematical inquiry in SketchUp: students explain a problem, build a model, compare it with their intentions, and improve it. This guide describes the V1.9.7 workflow for teachers and students.
 
-**Time-limited release, valid through 30 June 2027 (inclusive).** The extension uses the computer’s local date. A reminder appears on 24 June. Modules 01–08 stop working on 1 July 2027. Existing models are preserved.
+**Time-limited release, valid through 30 June 2027 (inclusive).** The extension uses the computer’s local date. A reminder appears on 24 June. Modules 01–09 stop working on 1 July 2027. Existing models are preserved.
 
-The maintainer confirmed hands-on testing in SketchUp, a valid signature and permission to distribute the included assets. Exact OS and SketchUp versions were not supplied. Test on a copy before classroom use. The installer retains the earlier DEV and unsigned-build wording.
+Check the signature in Extension Manager. Quit and restart SketchUp and confirm that V1.9.7 appears. Test with a copy of your model before class.
 
 ## Download and installation
 
-1. Read the release notes, validation status and known limitations for [V1.8.1](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.8.1). Download the RBZ attached to that release.
+1. Read the release notes, validation status and known limitations for [V1.9.7](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.9.7). Download the RBZ attached to that release.
 2. Save your SketchUp work and keep a backup of any existing installation package and test model.
 3. In SketchUp, choose **Extensions → Extension Manager → Install Extension**, select the downloaded `.rbz`, and follow the prompts. This menu sequence follows [SketchUp's official installation instructions](https://help.sketchup.com/en/extension-warehouse/installing-trial-extension).
 4. Open **Extensions → MAM Platform** or its toolbar button. Begin with a new test model and confirm the installed version before a lesson.
@@ -43,7 +43,8 @@ Keep the original geometry while comparing alternatives. Slot data belongs to th
 | **05 Projection & Views** | Select one three-dimensional group/component, or complete connected geometry, then choose a view. | Front is viewed from −Y, top from +Z, left from −X, and isometric from +X/−Y/+Z. Switching views changes the camera. |
 | **06 AI Generate Object** | Compose and copy an English prompt, then open Meshy for an external generation task. | Proportions, symmetry, connectivity and the resulting geometry. |
 | **07 AI Render** | Compose and copy an English prompt, then use a model image or sketch with Veras externally. | Whether the visual result preserves the intended massing, openings and proportions. |
-| **08 Spatial Training 1** | Observe and reconstruct a target. | Compare its dimensions with section and profile evidence. |
+| **08 Inquiry I — Spatial Modeling** | Observe and reconstruct a target. | Compare its dimensions with section and profile evidence. |
+| **09 Inquiry II — Programmable Geometry** | Select a structure and vary one parameter. | Compare simulation with measurement. |
 
 ### Read previews carefully
 
@@ -84,13 +85,13 @@ Explore extrusions and stacked cubes in the built-in classroom or switch between
 
 ## Use AI as a design partner
 
-In 06 or 07, choose design dimensions and constraints, click **生成 / 更新提示词**, edit the English text if needed, and copy it. MAM composes this text deterministically; it does not call an AI API or automatically send models, images or prompts to an external site. Opening a site is a separate action. Teachers should check the external service's terms, account requirements and any fees before classroom use.
+In 06 or 07, choose design dimensions and constraints, click **生成 / 更新提示词**, edit the English text if needed, and copy it. These two modules assemble the prompt locally without calling an AI API or automatically sending models, images or prompts to an external site. Opening a site is a separate action. Teachers should check the external service's terms, account requirements and any fees before classroom use.
 
 Click **保留本轮为对照** before changing a dimension. The comparison shows changed menu parameters and preserves the previous prompt; inspect manual text edits as well. This history belongs to the current MAM window and is lost when it closes. Keep your own task record if needed, without student personal information.
 
 AI output is stochastic. A request for symmetry, exact proportions or a certain number of parts is not a guarantee. Repeat generations, examine constraint failures, and distinguish image appearance from measurable three-dimensional geometry. Do not attribute every difference between two outputs to the one parameter you changed. Task illustrations are not generated outcomes or student work.
 
-## 08 Spatial Training 1
+## 08 Inquiry I — Spatial Modeling
 
 Complete S, S+ and H in order, with up to three rounds per level. Observe the target before starting. The controls are locked until the timer starts. Returning from practice in 04 brings up a new case. Once started, each question allows 60 seconds. You can submit early. Switching modules and closing the panel are locked until submission. Timeouts submit automatically.
 
@@ -98,7 +99,22 @@ Complete S, S+ and H in order, with up to three rounds per level. Observe the ta
 - **S+** Read the dimensions from the drawing. Rotate or zoom each preview independently. Complete the set correctly to pass. Only missed questions carry into a retry.
 - **H** Compare the target with a height map, a horizontal cross section or a radial profile of your model. Each submission is marked immediately. The trophy requires one correct answer in grades 5–6, two in grade 7 or three in grades 8–9. Finish any remaining questions to earn one rocket per extra correct answer.
 
-Restarting SketchUp clears temporary progress. Only the best achievement and registration details persist locally. A computer reset may erase them. Remove student details from public reports.
+Restarting SketchUp clears temporary progress. The default bank retains the best achievement and registration details locally. A computer reset may erase them. Remove student details from public reports.
+
+Module 08 starts with nine tasks. Select **Load project** for a teacher-provided bank. Restarting restores the default bank. Select **Export inquiry report** before leaving the session.
+
+## 09 Inquiry II — Programmable Geometry
+
+Choose F1 for load bearing or F2 for deformation. In F2, keep slit length fixed and predict how spacing will affect extension. Change the spacing, inspect the simulation and record how the result compares with the prediction. Measure a physical sample separately to test its real behavior. A teacher can also supply a project. Export a report before leaving.
+
+## Teacher Portal
+
+1. Open **Teacher Portal** at the top right and enter the teacher passcode. Sign-in connects independently of 3D workspace initialization.
+2. Select **Load demo** for sample records. For classroom work, select **Import reports** and choose several JSON files or the assignment folder. Check the project and version, choose the group and review sample sizes and missing values.
+3. Compare a student's original task, submitted values and parameter history. Ask what change they expected in the cross section when they adjusted one parameter. A recorded action alone cannot establish understanding.
+4. For online use, open **AI settings** and set a model and data mode for each service. Avoid storing keys on shared accounts. Review the individual analysis preview and remove identifying information before sending it. Online student hints start disabled after a restart.
+
+Group statistics run locally. Individual AI feedback and online student hints are optional and may incur OpenAI API charges. Check school authorization and privacy requirements before use. Store plaintext JSON reports in a restricted folder because they may include student details.
 
 ## Three inquiry tasks
 

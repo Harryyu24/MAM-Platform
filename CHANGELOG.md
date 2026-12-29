@@ -2,6 +2,23 @@
 
 [简体中文](CHANGELOG.zh-CN.md) · [Project overview](README.md)
 
+## 1.9.7 — 2026-12-29
+
+[Download V1.9.7](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.9.7) · Valid through 30 June 2027 inclusive
+
+- 08 Inquiry I — Spatial Modeling retains nine default tasks across S, S+ and H and supports custom banks and report export.
+- 09 Inquiry II — Programmable Geometry supports load-bearing and deformation investigations, simulations, project import and report export.
+- The Teacher Portal supports batch imports, local group statistics and individual action histories. A failed geometry startup no longer blocks teacher sign-in.
+- Individual reports and online hints have separate model and data mode settings.
+
+Group statistics run locally. Individual AI feedback and online student hints are optional and may incur OpenAI API charges. Check school authorization and privacy requirements before use. Store plaintext JSON reports in a restricted folder because they may include student details.
+
+The maintainer confirmed successful use in SketchUp, a valid signature and permission to distribute the assets. The package contains 17 encrypted Ruby implementation files. The loader, interface and images remain readable. To preserve the signature, the installer retains its DEV label and pre-signing notes. Check the signature in SketchUp Extension Manager. Specific OS and SketchUp versions were not reported.
+
+[MAM_Platform_V1.9.7.rbz](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.9.7/MAM_Platform_V1.9.7.rbz) · [SHA256SUMS.txt](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.9.7/SHA256SUMS.txt) · 735,362 bytes
+
+SHA-256 `c44da61052ab2123fbbd1eba5b60dba9811829db6e0b03ce642e860e3da3c82d`
+
 ## 1.8.1 — 2026-12-25
 
 [Download V1.8.1](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.8.1). **Time-limited release, valid through 30 June 2027 (inclusive).** The extension uses the computer’s local date. A reminder appears on 24 June. Modules 01–08 stop working on 1 July 2027. Existing models are preserved.

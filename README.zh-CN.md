@@ -4,7 +4,7 @@
 
 **Understand → Model → Improve｜理解 → 建模 → 改进**
 
-[English](README.md) · [下载 V1.8.1](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.8.1) · [使用指南](docs/USER_GUIDE.zh-CN.md) · [版本说明](CHANGELOG.zh-CN.md) · [问题反馈](https://github.com/Harryyu24/MAM-Platform/issues)
+[English](README.md) · [下载 V1.9.7](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.9.7) · [使用指南](docs/USER_GUIDE.zh-CN.md) · [版本说明](CHANGELOG.zh-CN.md) · [问题反馈](https://github.com/Harryyu24/MAM-Platform/issues)
 
 MAM Platform 依托 SketchUp，为中小学生提供数学探究与三维建模环境，帮助学生把公式、参数关系和几何变换与空间模型联系起来。
 
@@ -12,13 +12,17 @@ MAM Platform 依托 SketchUp，为中小学生提供数学探究与三维建模�
 
 ## 当前状态
 
-**V1.8.1 已发布。** 下载 [MAM_Platform_V1.8.1.rbz](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.8.1/MAM_Platform_V1.8.1.rbz) 和 [SHA-256 校验文件](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.8.1/SHA256SUMS.txt)。
+**V1.9.7 已发布。** 下载 [MAM_Platform_V1.9.7.rbz](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.9.7/MAM_Platform_V1.9.7.rbz) 和 [SHA-256 校验文件](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.9.7/SHA256SUMS.txt)。
 
-**限时版有效期至 2027 年 6 月 30 日（含）。** 按电脑本地日期判断，6 月 24 日开始提醒，7 月 1 日起 01–08 模块停止使用。到期不删除已有模型。
+**限时版有效期至 2027 年 6 月 30 日（含）。** 按电脑本地日期判断，6 月 24 日开始提醒，7 月 1 日起 01–09 模块停止使用。到期不删除已有模型。
 
-负责人已确认 SketchUp 实机运行、签名有效和案例素材可公开。未提供具体操作系统及 SketchUp 版本，请在课堂使用前用模型副本试运行。原件保留了签名前的 DEV 和未签名说明。
+本版保留签名前的 DEV 字样和附带说明。请在扩展程序管理器中检查签名，完全退出并重启 SketchUp，确认版本为 V1.9.7。上课前请先用模型副本试运行。
 
-## 八个功能模块
+**V1.9.7** 把建模与学习过程联系起来。学生可在 08 和 09 导出探究报告。教师在分析中心批量导入报告，比较不同题目的表现，查看学生改动参数的顺序，再决定下一步追问什么。
+
+群体统计在本机完成。个体诊断与学生在线助教需单独配置，调用 OpenAI API 可能产生费用。请先核对学校授权和数据保护要求。探究报告为明文 JSON，可能含学生信息，请存放在受限文件夹中。
+
+## 九个功能模块
 
 | 编号 | 正式名称 | 数学探究内容 |
 | --- | --- | --- |
@@ -29,7 +33,8 @@ MAM Platform 依托 SketchUp，为中小学生提供数学探究与三维建模�
 | 05 | Projection & Views | 主视、俯视、左视和立体平行投影 |
 | 06 | AI Generate Object | 结构化提示词与 Meshy 三维设计探索 |
 | 07 | AI Render | 结构化提示词与 Veras 视觉探索 |
-| 08 | Spatial Training 1 | 观察案例、读图、限时调参重构与分层反馈 |
+| 08 | Inquiry I — Spatial Modeling | 限时读图重构，记录调参过程 |
+| 09 | Inquiry II — Programmable Geometry | 设计结构、观察模拟、对照实测 |
 
 公共图形工作区提供 **A—F 暂存位**，保存几何对象的独立副本。参数模型库包含波形曲面、正多边形棱柱、圆台、旋转曲面、扭转棱柱和径向波纹曲面。
 
@@ -45,13 +50,13 @@ MAM Platform 依托 SketchUp，为中小学生提供数学探究与三维建模�
 
 **01—05** 使用确定性数学和几何运算。曲面以网格离散近似，分段数量会影响近似程度；轻量预览用于观察数学结构，不提供工程级渲染或精确隐藏线判断。运动生成和布尔示例有明确标识，实际结果需要通过 SketchUp 原生操作生成。
 
-**06—07** 在本地组合可编辑的英文提示词，并提供外部 AI 服务链接。MAM 不调用第三方 AI API，不自动上传模型、图片或提示词。访问外部服务由使用者主动操作，可能需要账号或付费。
+**06—07** 在本地组合可编辑的英文提示词，并提供外部 AI 服务链接。这两个模块不调用第三方 AI API，不自动上传模型、图片或提示词。访问外部服务由使用者主动操作，可能需要账号或付费。
 
 AI 输出具有随机性，可能偏离比例、对称性或拓扑约束。应逐项评价约束是否满足，不能简单地把两次生成的所有差异归因于某个提示词参数。提示词对照仅保存在当前对话框会话中。
 
 ## 安装与开始使用
 
-请从 [V1.8.1 Release](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.8.1) 下载 `.rbz`，按照[安装与使用指南](docs/USER_GUIDE.zh-CN.md)操作；更新前备份已有模型。MAM 作为 SketchUp 桌面扩展运行。
+请从 [V1.9.7 Release](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.9.7) 下载 `.rbz`，按照[安装与使用指南](docs/USER_GUIDE.zh-CN.md)操作；更新前备份已有模型。MAM 作为 SketchUp 桌面扩展运行。
 
 ## 轻量课堂 HTML 工具
 

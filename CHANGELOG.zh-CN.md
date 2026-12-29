@@ -2,6 +2,23 @@
 
 [English](CHANGELOG.md) · [平台介绍](README.zh-CN.md)
 
+## 1.9.7 — 2026-12-29
+
+[下载 V1.9.7](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.9.7) · 有效期至 2027 年 6 月 30 日（含）
+
+- 08 探究 I — 空间建模保留 S、S+、H 和九道默认题，支持自定义题库及报告导出。
+- 09 探究 II — 可编程几何提供承载能力和变形控制探究，支持模拟、项目导入和报告导出。
+- 分析中心支持批量导入、本地群体统计和个体操作轨迹。修复三维工作区初始化失败导致教师无法登录的问题。
+- 教师个体报告与学生在线提示可分别设置模型和用量模式。
+
+群体统计在本机完成。个体诊断与学生在线助教需单独配置，调用 OpenAI API 可能产生费用。请先核对学校授权和数据保护要求。探究报告为明文 JSON，可能含学生信息，请存放在受限文件夹中。
+
+本次发布使用负责人已确认实机运行、签名有效及素材可公开的安装包。包内 17 个 Ruby 实现文件已加密，入口、前端和图片仍可读取。为保留原始签名，安装包内仍有 DEV 字样和签名前的说明。签名状态请以 SketchUp 扩展程序管理器为准。未提供实测操作系统和 SketchUp 版本。
+
+[MAM_Platform_V1.9.7.rbz](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.9.7/MAM_Platform_V1.9.7.rbz) · [SHA256SUMS.txt](https://github.com/Harryyu24/MAM-Platform/releases/download/v1.9.7/SHA256SUMS.txt) · 735,362 字节
+
+SHA-256 `c44da61052ab2123fbbd1eba5b60dba9811829db6e0b03ce642e860e3da3c82d`
+
 ## 1.8.1 — 2026-12-25
 
 [下载 V1.8.1](https://github.com/Harryyu24/MAM-Platform/releases/tag/v1.8.1)。**限时版有效期至 2027 年 6 月 30 日（含）。** 按电脑本地日期判断，6 月 24 日开始提醒，7 月 1 日起 01–08 模块停止使用。到期不删除已有模型。
