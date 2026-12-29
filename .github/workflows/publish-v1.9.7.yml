@@ -1,0 +1,39 @@
+name: Publish MAM Platform v1.9.7
+on:
+  push:
+    branches: ['release/publish-v1.9.7']
+permissions:
+  contents: write
+concurrency: publish-mam-1-9-7
+jobs:
+  release:
+    if: github.repository == 'Harryyu24/MAM-Platform' && github.actor == 'Harryyu24'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the approved installer and publish its checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: Harryyu24/MAM-Platform
+          TARGET: a5527cc3a63012dfff5f9f969e68e4e05957443f
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GH_REPO/branches/main" --jq '.commit.sha')" = 'b1fd005c2b8a8416afa963bfa90dc785e83ac88f'
+          if gh release view v1.9.7 --repo "$GH_REPO" >/dev/null 2>&1; then
+            echo "v1.9.7 already exists. No changes."
+            exit 0
+          fi
+          gh api "repos/$GH_REPO/git/blobs/ea6fbcb5f61141479b674094e91feea147c27058" --jq .content | base64 -d > MAM_Platform_V1.9.7.rbz
+          test "$(wc -c < MAM_Platform_V1.9.7.rbz)" -eq 735362
+          printf '%s  %s\n' 'c44da61052ab2123fbbd1eba5b60dba9811829db6e0b03ce642e860e3da3c82d' 'MAM_Platform_V1.9.7.rbz' > SHA256SUMS.txt
+          sha256sum --check SHA256SUMS.txt
+          gh api "repos/$GH_REPO/contents/RELEASE-v1.9.7.md?ref=$GITHUB_SHA" --jq .content | base64 -d > notes.md
+          grep -Fq 'c44da61052ab2123fbbd1eba5b60dba9811829db6e0b03ce642e860e3da3c82d' notes.md
+          gh release create v1.9.7 --repo "$GH_REPO" --draft --target "$TARGET" --title "MAM Platform V1.9.7" --notes-file notes.md MAM_Platform_V1.9.7.rbz SHA256SUMS.txt
+          mkdir verify
+          gh release download v1.9.7 --repo "$GH_REPO" --dir verify
+          cmp SHA256SUMS.txt verify/SHA256SUMS.txt
+          (cd verify && sha256sum --check SHA256SUMS.txt)
+          test "$(gh api "repos/$GH_REPO/branches/main" --jq '.commit.sha')" = 'b1fd005c2b8a8416afa963bfa90dc785e83ac88f'
+          gh release edit v1.9.7 --repo "$GH_REPO" --draft=false --latest
