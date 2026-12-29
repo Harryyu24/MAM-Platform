@@ -22,6 +22,22 @@ The signed package retains its original DEV label and pre-signing notes. Check t
 
 Group statistics run locally. Individual AI feedback and online student hints are optional and may incur OpenAI API charges. Check school authorization and privacy requirements before use. Store plaintext JSON reports in a restricted folder because they may include student details.
 
+---
+
+## Recent Seminar Activities
+
+### Paper Worlds — MAM Winter Geometry Art Project 2026–27
+
+Explore the intersection of mathematics, geometry, architecture and paper engineering. Design a three-dimensional pop-up structure that folds flat into a single sheet of paper.
+
+- **Participants:** Grades 5–8
+- **Online Submission Deadline:** February 16, 2027 (Shanghai Time)
+- **Shortlisted Physical Models Due:** February 22, 2027
+
+**[Visit the Project Website · Student Guide · Online Submission](https://hallowed-geranium-a44.notion.site/Paper-Worlds-44506719ea68812cb85be2ac99c3f36c)**
+
+---
+
 ## Nine connected tools
 
 | Module | Tool | Explore |
