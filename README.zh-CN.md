@@ -22,6 +22,22 @@ MAM Platform 依托 SketchUp，为中小学生提供数学探究与三维建模�
 
 群体统计在本机完成。个体诊断与学生在线助教需单独配置，调用 OpenAI API 可能产生费用。请先核对学校授权和数据保护要求。探究报告为明文 JSON，可能含学生信息，请存放在受限文件夹中。
 
+---
+
+## Recent Seminar Activities
+
+### Paper Worlds — MAM Winter Geometry Art Project 2026–27
+
+Explore the intersection of mathematics, geometry, architecture and paper engineering. Design a three-dimensional pop-up structure that folds flat into a single sheet of paper.
+
+- **Participants:** Grades 5–8
+- **Online Submission Deadline:** February 16, 2027 (Shanghai Time)
+- **Shortlisted Physical Models Due:** February 22, 2027
+
+**[Visit the Project Website · Student Guide · Online Submission](https://hallowed-geranium-a44.notion.site/Paper-Worlds-44506719ea68812cb85be2ac99c3f36c)**
+
+---
+
 ## 九个功能模块
 
 | 编号 | 正式名称 | 数学探究内容 |
